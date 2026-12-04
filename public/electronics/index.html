@@ -77,6 +77,11 @@ header.top .wrap { display: flex; align-items: center; justify-content: space-be
 
 section { padding: 48px 0; }
 section + section { border-top: 1px solid var(--line); }
+.reviews .score { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-top: 22px; }
+.reviews .big { font-size: 56px; font-weight: 800; line-height: 1; color: var(--ink); }
+.reviews .stars { color: #E7A400; font-size: 26px; letter-spacing: 3px; direction: ltr; }
+.reviews .meta { color: var(--muted); font-size: 16px; }
+.reviews .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
 .eyebrow { color: var(--red); font-weight: 600; font-size: 15px; margin-bottom: 6px; }
 h2 { font-size: clamp(24px, 4.5vw, 32px); font-weight: 800; }
 .sub { color: var(--muted); margin-top: 8px; max-width: 38em; }
@@ -194,6 +199,20 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <figure><img src="images/work-6-lithium-cells.jpg" alt="خلايا بطارية ليثيوم أثناء الفحص" loading="lazy" width="1000" height="750"><figcaption>خلايا بطارية ليثيوم أثناء الفحص</figcaption></figure>
         <figure><img src="images/work-7-lifepo4-pack.jpg" alt="بطارية ليثيوم LiFePO4 ‏51.2 فولت" loading="lazy" width="1000" height="750"><figcaption>بطارية ليثيوم LiFePO4 ‏51.2 فولت</figcaption></figure>
         <figure><img src="images/work-8-bms-rack.jpg" alt="رف بطاريات مع نظام إدارة BMS" loading="lazy" width="1000" height="750"><figcaption>رف بطاريات مع نظام إدارة BMS</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="reviews">
+    <div class="wrap">
+      <div class="eyebrow">آراء الزبائن</div>
+      <h2>تقييم زبائننا على Google</h2>
+      <div class="score">
+        <span class="big num">5.0</span>
+        <div><div class="stars" aria-label="5 من 5 نجوم">★★★★★</div><div class="meta">بناءً على 3 تقييمات على Google</div></div>
+      </div>
+      <div class="actions">
+        <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=ADR+Electronics+Ain+Halla+Aley" target="_blank" rel="noopener">اقرأ التقييمات على Google</a>
       </div>
     </div>
   </section>
